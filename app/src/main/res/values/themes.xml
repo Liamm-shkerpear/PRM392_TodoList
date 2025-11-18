@@ -1,0 +1,49 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!--  Base application theme.  -->
+    <style name="Theme.ListTodo" parent="Theme.Material3.DayNight.NoActionBar">
+        <!--  SỬA DUY NHẤT Ở ĐÂY: Đổi theme cha để tương thích với Material Components -->
+
+        <!--  Primary brand color.  -->
+        <item name="colorPrimary">@color/cerulean</item> <!-- Đổi thành màu chính của bạn -->
+        <item name="colorPrimaryVariant">@color/white</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!--  Secondary brand color.  -->
+        <item name="colorSecondary">@color/cerulean</item>
+        <item name="colorSecondaryVariant">@color/cerulean</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <!--  Status bar color.  -->
+        <item name="android:statusBarColor">@color/white</item> <!-- Sửa thành màu trắng cho đẹp -->
+        <!--  Customize your theme here.  -->
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">?attr/colorPrimaryVariant</item>
+        <item name="colorAccent">@color/cerulean</item>
+    </style>
+
+    <!-- CÁC STYLE CŨ CỦA BẠN ĐƯỢC GIỮ NGUYÊN -->
+    <style name="button">
+        <item name="android:background">@drawable/button</item>
+        <item name="android:padding">@dimen/_4sdp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/_15sdp</item>
+        <item name="android:fontFamily">@font/segoebold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:layout_marginTop">@dimen/_14sdp</item>
+    </style>
+    <style name="edit_text">
+        <item name="android:background">@drawable/edit_text</item>
+        <item name="android:padding">@dimen/_12sdp</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textColorHint">@color/gray</item>
+        <item name="android:textSize">@dimen/_14sdp</item>
+        <item name="android:fontFamily">@font/segoebold</item>
+    </style>
+    <style name="radio_button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">@dimen/_3sdp</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/_14sdp</item>
+        <item name="android:fontFamily">@font/segoebold</item>
+    </style>
+
+</resources>
